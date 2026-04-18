@@ -32,17 +32,27 @@ const HomePage: FC = () => (
       <h1 class="text-4xl font-bold mb-3 bg-gradient-to-r from-red-400 to-red-300 bg-clip-text text-transparent">
         Khalil
       </h1>
-      <p class="text-lg text-red-200 mb-10 leading-relaxed">
+      <p class="text-lg text-red-200 mb-6 leading-relaxed">
         Tall, Dark, and Handsome. ✌️
       </p>
 
       {/* Interests */}
-      <div class="flex flex-wrap justify-center gap-2 mb-10">
+      <div class="flex flex-wrap justify-center gap-2 mb-8">
         {['🏀 Sports', '🎬 Movies', '✈️ Traveling'].map((tag) => (
           <span class="px-3 py-1 text-sm rounded-full bg-red-900 text-red-200 border border-red-800">
             {tag}
           </span>
         ))}
+      </div>
+
+      {/* Links */}
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <a href="https://github.com/Khalil25-git" class="px-4 py-2 text-sm rounded-lg bg-red-900 text-red-200 border border-red-800 hover:bg-red-800 transition">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/krkm" class="px-4 py-2 text-sm rounded-lg bg-red-900 text-red-200 border border-red-800 hover:bg-red-800 transition">
+          LinkedIn
+        </a>
       </div>
 
       {/* Footer */}
